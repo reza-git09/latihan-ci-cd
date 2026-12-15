@@ -31,7 +31,7 @@ Proyek Python sederhana (fungsi `tambah` dan `kurang` pada `main.py`) yang dipak
 ## Cara Instalasi (Windows PowerShell)
 
 ```powershell
-git clone https://github.com/USERNAME/latihan-ci-cd.git
+git clone https://github.com/reza-git09/latihan-ci-cd.git
 cd latihan-ci-cd
 python -m venv venv
 .\venv\Scripts\Activate.ps1
