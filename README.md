@@ -80,3 +80,10 @@ Threshold coverage adalah **80%**, diatur lewat `--cov-fail-under=80`. Jika cove
 ## Kesimpulan
 
 Dengan kombinasi pre-commit hook (lapisan lokal), GitHub Actions (lapisan server), coverage gate 80%, dan branch protection, standar kode ditegakkan secara otomatis dan konsisten. Kode yang tidak memenuhi standar tidak dapat masuk ke branch `main`.
+
+## Bukti Quality Gate
+
+- Commit tidak standar ditolak oleh pre-commit hook (Ruff dan Black).
+- Pull Request dengan format rusak gagal di CI, lalu lulus setelah diperbaiki.
+- Pull Request dengan coverage di bawah 80% gagal di langkah Run Tests with Coverage.
+- Push langsung ke branch main ditolak oleh ruleset protect-main.
